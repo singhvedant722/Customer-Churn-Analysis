@@ -54,3 +54,13 @@ pip install -r requirements.txt
 jupyter notebook churn-analysis.ipynb
 ```
 **Author:** Vedant Singh | [GitHub](https://github.com/singhvedant722)
+## Power BI Dashboard
+
+![Churn Dashboard](dashboard/churn_dashboard.png)
+
+**Key insights:**
+- Month-to-month customers churn at 42.7%, versus only 2.8% for two-year contracts.
+- Customers paying by electronic check churn the most (45.3%).
+- Fiber optic users churn at 41.9%, far above DSL users (19.0%).
+
+The Power BI file is in the `dashboard` folder (`churn_dashboard.pbix`).
